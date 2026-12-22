@@ -1,0 +1,6 @@
+{
+  "name": "DentaCure Dental Clinic",
+  "description": "Precision implantology, clear aligners, endodontics, and restorative dentistry in Indiranagar, Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
